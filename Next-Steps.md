@@ -2,3 +2,6 @@ Our first step will just be to get two laptops to produce two separate tones, an
 
 We'll start by exploring Eddie's library: PySound.
 
+
+Also, if we end up going the hybrid app route to use the iPads, here's Ionic: http://ionicframework.com/
+
