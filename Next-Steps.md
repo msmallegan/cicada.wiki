@@ -2,6 +2,14 @@ Our first step will just be to get two laptops to produce two separate tones, an
 
 We'll start by exploring audio capabilities in Python.  It looks like Friture ( http://friture.org/ ) will be relevant.  They are using pyaudio ( http://people.csail.mit.edu/hubert/pyaudio/ ) to get audio from the microphone.
 
-
 Also, if we end up going the hybrid app route to use the iPads, here's Ionic: http://ionicframework.com/
 
+Pitch detection
+---------------
+
+The "pitch detection problem" apparently has a long history: http://en.wikipedia.org/wiki/Pitch_detection_algorithm  It seems that doing it well requires fiddling, so we probably want to use something someone's already written...
+
+Some potential Python algorithms:
+- YAAPT (though more often used for speech?) http://ws2.binghamton.edu/zahorian/yaapt.htm https://pypi.python.org/pypi/AMFM_decompy/1.0.1
+- https://gist.github.com/endolith/255291
+- aubio http://aubio.org/
