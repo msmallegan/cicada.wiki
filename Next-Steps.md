@@ -13,3 +13,14 @@ Some potential Python algorithms:
 - YAAPT (though more often used for speech?) http://ws2.binghamton.edu/zahorian/yaapt.htm https://pypi.python.org/pypi/AMFM_decompy/1.0.1
 - https://gist.github.com/endolith/255291
 - aubio http://aubio.org/ e.g. http://aubio.org/manpages/latest/aubiopitch.1.html
+
+
+To do 11/3/2014
+---------------
+
+- More pleasant sound! (MIDI?)
+- (Eventually) Multiple platforms
+- Look into www.pygame.org
+- Try chords?
+- Web-based database for visualizations
+- Signal propagation with many individuals
