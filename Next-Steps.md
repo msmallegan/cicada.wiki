@@ -24,3 +24,9 @@ To do 11/3/2014
 - Try chords?
 - Web-based database for visualizations
 - Signal propagation with many individuals
+
+To do 11/17/2014
+---------------------
+
+- Tempo/rhythm matching
+- Use frequency plots from real-world examples (e.g. orchestra tuning, or more random process)
