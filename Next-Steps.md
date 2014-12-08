@@ -30,3 +30,9 @@ To do 11/17/2014
 
 - Tempo/rhythm matching
 - Use frequency plots from real-world examples (e.g. orchestra tuning, or more random process)
+
+To do 12/8/2014
+---------------
+
+- Send pitches to server for plotting
+- Get running on Windows laptops
