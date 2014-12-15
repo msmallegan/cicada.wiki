@@ -36,3 +36,11 @@ To do 12/8/2014
 
 - Send pitches to server for plotting
 - Get running on Windows laptops
+
+To do 12/15/2014
+----------------
+
+Time to do a web-based implementation!
+- Sound input and Pitch detection: https://github.com/cwilso/pitchdetect
+- Sound output using p5js and WebGL: http://p5js.org/learn/examples/Sound__Note_Envelope.php
+- (Can also do sound input with p5js: http://p5js.org/learn/examples/Sound_Mic_Input.php )
