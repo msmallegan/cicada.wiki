@@ -45,3 +45,7 @@ Time to do a web-based implementation!
 - Sound output using p5js and WebGL: http://p5js.org/learn/examples/Sound__Note_Envelope.php
 - (Can also do sound input with p5js: http://p5js.org/learn/examples/Sound_Mic_Input.php )
 - More info about p5.js (we probably want "instance mode"): https://github.com/lmccart/p5.js/wiki/p5.js-overview#instantiation--namespace
+- Another HTML tuner: http://www.leshylabs.com/apps/tuner/
+- An HTML Guitar tuner: http://www.freetuner.co/
+- A tuner which is supposed to show autocorrelation: http://deibelman.github.io/dart-mic/demo.html
+- Signal processing for javascript: https://github.com/corbanbrook/dsp.js/
