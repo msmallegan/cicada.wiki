@@ -44,3 +44,4 @@ Time to do a web-based implementation!
 - Sound input and Pitch detection: https://github.com/cwilso/pitchdetect
 - Sound output using p5js and WebGL: http://p5js.org/learn/examples/Sound__Note_Envelope.php
 - (Can also do sound input with p5js: http://p5js.org/learn/examples/Sound_Mic_Input.php )
+- More info about p5.js (we probably want "instance mode"): https://github.com/lmccart/p5.js/wiki/p5.js-overview#instantiation--namespace
