@@ -49,3 +49,10 @@ Time to do a web-based implementation!
 - An HTML Guitar tuner: http://www.freetuner.co/
 - A tuner which is supposed to show autocorrelation: http://deibelman.github.io/dart-mic/demo.html
 - Signal processing for javascript: https://github.com/corbanbrook/dsp.js/
+
+
+To Do 1/28/2015
+---------------
+- Initialize frequencies randomly
+- Dropdown on positions
+--Don't send data until a valid position is set.
