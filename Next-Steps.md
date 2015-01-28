@@ -56,3 +56,6 @@ To Do 1/28/2015
 - Initialize frequencies randomly
 - Dropdown on positions
 - Don't send data until a valid position is set.
+- Implement multiple stepping methods & allow for changes to gap duration.
+- Pause button.
+- Curmudgeon button?
