@@ -59,3 +59,5 @@ To Do 1/28/2015
 - Implement multiple stepping methods & allow for changes to gap duration.
 - Pause button.
 - Curmudgeon button?
+- Make old cicadas disappear
+- Historical visualization
