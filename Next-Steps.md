@@ -55,4 +55,4 @@ To Do 1/28/2015
 ---------------
 - Initialize frequencies randomly
 - Dropdown on positions
---Don't send data until a valid position is set.
+- Don't send data until a valid position is set.
